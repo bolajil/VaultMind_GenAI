@@ -1,0 +1,14 @@
+{
+  "name": "AWS_index",
+  "created": 1755286466.5256512,
+  "documents": 1,
+  "total_chunks": 13,
+  "files": [
+    "introduction-aws-security.pdf"
+  ],
+  "settings": {
+    "chunk_size": 800,
+    "overlap": 100,
+    "chunking_type": "Standard"
+  }
+}
